@@ -7,7 +7,7 @@ if defined CI (
 )
 
 set "DEST=G:\Steam\steamapps\common\MGS2\plugins\MGS2-Demastered-Substance-Edition.asi"
-set "SRC=C:\Development\Git\MGS2-Demastered-Substance-Edition\ASI Mod\x64\Release\MGS2-Demastered-Substance-Edition.asi"
+set "SRC=F:\Mod_Dev\MGS2\MGS2-Demastered-Substance-Edition\ASI Mod\x64\Release\MGS2-Demastered-Substance-Edition.asi"
 
 if exist "%DEST%" (
     echo Found existing ASI, updating...

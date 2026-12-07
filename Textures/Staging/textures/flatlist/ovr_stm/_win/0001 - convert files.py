@@ -34,8 +34,8 @@ DPF_NOMIPS = Path(r"J:\Mega\Games\MG Master Collection\Self made mods\Tooling\CT
 CTXR_TOOL_EXE = Path(r"J:\Mega\Games\MG Master Collection\Self made mods\Tooling\CTXR File Conversion\mgs2-param\CtxrTool.exe")
 CTXR_TOOL_SUCCESS_LINE = "Running CtxrTool v1.3: Visit https://github.com/Jayveer/CtxrTool for updates:"
 
-NO_MIP_REGEX_PATH = Path(r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\no_mip_regex.txt")
-MANUAL_UI_TEXTURES_PATH = Path(r"C:\Development\Git\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\ps2 textures\manual_ui_textures.txt")
+NO_MIP_REGEX_PATH = Path(r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\no_mip_regex.txt")
+MANUAL_UI_TEXTURES_PATH = Path(r"F:\Mod_Dev\MGS2\Afevis-MGS2-Bugfix-Compilation\Texture Fixes\ps2 textures\manual_ui_textures.txt")
 
 
 CSV_FLUSH_SECONDS = 5.0

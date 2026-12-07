@@ -7,7 +7,7 @@ from pathlib import Path
 
 
 CSV_PATH = Path(
-    r"C:\Development\Git\MGS2-PS2-Textures\u - dumped from substance\mgs2_ps2_substance_version_dates.csv"
+    r"F:\Mod_Dev\MGS2\MGS2-PS2-Textures\u - dumped from substance\mgs2_ps2_substance_version_dates.csv"
 )
 
 MAX_WORKERS = 8
