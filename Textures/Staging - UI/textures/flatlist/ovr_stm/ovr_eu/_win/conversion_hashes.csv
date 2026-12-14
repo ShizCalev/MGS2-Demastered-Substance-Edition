@@ -6,6 +6,7 @@ filename,before_hash,ctxr_hash,mipmaps,origin_folder,opacity_stripped,upscaled,u
 00481d9d,606a055cea5eadff5bafb1f8b1249fb3ad4dbbdc,413a3470386d3f260b012ce1e79417102b6bc8da,false,Self Remade\Finalized\Not Demaster Fixed\Demaster Fixed\Shared\UI\Shared,false,false,0,none,5,true,false
 004d1d9d,cf331eec33ffcc8f25791c584624784242ae062f,69163b4c220b542a5c1c67f6ed54085ba3f29576,false,Self Remade\Finalized\Not Demaster Fixed\Demaster Fixed\Shared\UI\Shared,false,false,0,none,5,true,false
 004f1d9d,0e86b4aa99c3edc58b888322c418cad2a285813a,752c91d81e03a2739ae3982be65d6a0ff3d6db1c,false,Self Remade\Finalized\Not Demaster Fixed\Demaster Fixed\Shared\UI\Shared,false,false,0,none,5,true,false
+006e6ff1,a9b7fe4a550842192517f1229aeeec1ccdde82a6,b292e2c4b11ec2fc0850526639dc5799e3a9fa70,false,Self Remade\Finalized\Not Demaster Fixed\Demaster Fixed\Shared\UI\Shared,false,false,0,none,5,true,false
 006f7421,1e5ab9bbc6d62a3366af50e38f6a13e3230ced07,e37e1e4192e8f72819bd3b4c93fa854c21ee0de5,false,Self Remade\Finalized\Not Demaster Fixed\Demaster Fixed\Shared\UI\Shared,false,false,0,none,5,true,false
 00919e1e,3f5e24d1bcb7dbc443ecc0b7ffa8bc404eae2612,5d2907606628f5a7e2ea85520f7423437f568dba,false,Self Remade\Finalized\Not Demaster Fixed\Demaster Fixed\Shared\UI\Shared,true,false,0,none,5,true,false
 00bc9205,7296cd13cf0ecc546eb543aff8def4a7a1fb9d94,74ac5577f1f102c8fc088a48210758ad9506291c,false,Self Remade\Finalized\Not Demaster Fixed\Demaster Fixed\Shared\UI\Shared,false,false,0,none,5,true,false
@@ -13,12 +14,8 @@ filename,before_hash,ctxr_hash,mipmaps,origin_folder,opacity_stripped,upscaled,u
 00cdeba7,a3b7940c108209344bc299ad557a8a17802cfe0d,fae9b256e1de61fe43b30e499f570ff41a7df19b,false,Self Remade\Finalized\Not Demaster Fixed\Demaster Fixed\Shared\UI\Shared,false,false,0,none,5,true,false
 00fcb7ac,f07ec0426d69c200cad051ef4621ea37f18371d0,82185329b2c3fd104661b7f318fb1cf898299cc8,false,ps2 textures\OPAQUE\bp_remade\no_mip_fixes\ui,true,false,0,none,5,true,false
 00fcbfac,26eb16f6020a20b197bdf48266e14656af2bac05,7353e0399ac827267991f8084736ef2ba63c8612,false,ps2 textures\OPAQUE\bp_remade\no_mip_fixes\ui,true,false,0,none,5,true,false
-animal_alp_ovl.bmp,22092c1a8c2e2c08d3422e901e9ced2710ae33b3,9dc4f5247662afcab4bc5fce203264f24b49323b,false,ps2 textures\OPAQUE\bp_remade\no_mip_fixes\ui,true,false,0,none,5,true,false
 berrazano_alp_ovl.bmp,b6e7fc9d4e7a0b790e037b9f2636ea2b25f61f6b,6b7a7e3c2bf5d35882f6ca089b59673eabb9cc9e,false,ps2 textures\HAS ALPHA\no_mip_fixes\ui,false,false,0,none,5,true,false
 bigshell_alp_ovl.bmp,e0408dfd956bfab331a23cd0396452d103675223,cb49c2e6fe01ef417e05e2329f072e631ae45a80,false,ps2 textures\HAS ALPHA\no_mip_fixes\ui,false,false,0,none,5,true,false
 exit_alp_ovl.bmp,1c2913c5cb84c29895b37e6751173a25ac9456ff,001ce0fbdf5f8ecc211121fa30a8dccd604f7645,false,Self Remade\Finalized\Not Demaster Fixed\Demaster Fixed\Shared\UI\Shared,false,false,0,none,5,true,false
 kcej_logo_alp_ovl.bmp,e499ce5c0c2e309bd3221ee132f5642ba933e6c1,d640f585f6ee4647e9fa9f6eacf70af592f9ad5e,false,Self Remade\Finalized\Not Demaster Fixed\Demaster Fixed\Shared\UI\Shared,true,false,0,none,5,true,false
-taisa_gb_alp_ovl.bmp,55f856a9edaa268f5cf745d2f240923f6c94dd0e,9e90a8513ddcf0e1835fab1e808dec9cae52b154,false,ps2 textures\OPAQUE\no_mip_fixes\ui,true,false,0,none,5,true,false
-taisa_mgs1_alp_ovl.bmp,0a33d4a50c5dfeb1ae3c7f0beaee46420545f23f,b3ada927ecd88fb2993c2f77ef52794d43038f9a,false,ps2 textures\OPAQUE\no_mip_fixes\ui,true,false,0,none,5,true,false
-taisa_msx_alp_ovl.bmp,59de3b5ad88640f284136146a53487d976c86902,2adcb3a772652fa6b39d3ae3d1d3302ed8418a58,false,ps2 textures\OPAQUE\no_mip_fixes\ui,true,false,0,none,5,true,false
 title_logo_blue_alp_ovl.bmp,07b7caa1f8614fbf2bba003d4f467d617477ac5c,6bb235218edd4963e683cf44a14e48e81ab86a27,false,Self Remade\Finalized\Not Demaster Fixed\Demaster Fixed\Shared\UI\Shared,false,false,0,none,5,true,false
